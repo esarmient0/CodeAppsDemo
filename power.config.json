@@ -1,0 +1,31 @@
+{
+  "version": "1.0",
+  "appId": "12091e4c-7266-4331-9dbf-b08e9b653173",
+  "appDisplayName": "Staff Directory App",
+  "region": "prod",
+  "environmentId": "dde733d1-2823-ed9f-bd97-37ade7947717",
+  "description": "",
+  "buildPath": "./dist",
+  "buildEntryPoint": "index.html",
+  "localAppUrl": "http://localhost:5173",
+  "logoPath": "Default",
+  "connectionReferences": {
+    "93b2e95c-bb39-493c-81be-3e8120fb6896": {
+      "id": "/providers/Microsoft.PowerApps/apis/shared_office365users",
+      "displayName": "Office 365 Users",
+      "dataSources": [
+        "office365users"
+      ],
+      "dataSets": {}
+    },
+    "9ec799d4-bcec-4c14-8c9f-7482edd27a9b": {
+      "id": "/providers/Microsoft.PowerApps/apis/shared_weatherapi-5f542eb02fea12baa4-5fa924644ea070ab85",
+      "displayName": "WeatherAPI",
+      "dataSources": [
+        "weatherapi_5f542eb02fea12baa4_5fa924644ea070ab85"
+      ],
+      "dataSets": {}
+    }
+  },
+  "databaseReferences": {}
+}
